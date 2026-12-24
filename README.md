@@ -1,5 +1,7 @@
 # Ultrasonic Distance Measurement
 
+![GitHub License](https://img.shields.io/github/license/kreier/ultrasonic)
+
 Initially started January 2016 these old programs still work. Now on display in front of 407B @AISVN.
 
 ![success](arduino/2019-10-18.jpg)
